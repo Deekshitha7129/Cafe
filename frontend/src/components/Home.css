@@ -1,0 +1,305 @@
+.homeContainer{
+    background-color: none;
+    position: relative;
+}
+
+.top-right-nav {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.welcome-text {
+    color: #FFF5E6;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.staff-login-link,
+.logout-btn {
+    background: none;
+    border: none;
+    color: #FFF5E6;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.staff-login-link:hover,
+.logout-btn:hover {
+    color: #f39c12;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.logout-btn {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background-color: rgba(211, 47, 47, 0.2);
+    border-color: rgba(211, 47, 47, 0.5);
+}
+
+
+/* Home - Home sector */
+.firstSectorHome{
+    position: relative;
+    background-image: url('../images/LandingImage.png');
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    font-family: 'Poppins';
+}
+
+.firstSecOverlay{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.firstSectorAlignDiv{
+    /* background-color: red; */
+    width: 1400px;
+    padding: 10px;
+}
+
+.logoContainer {
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.welcome-message {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 10px;
+    color: white;
+    font-size: 1.2em;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.welcome-message .username {
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.InfoContainer{
+    /* background-color: yellow; */
+}
+
+.InfoContainer h1{
+    font-size: 4.5em;
+    font-weight: bolder;
+}
+
+.InfoContainer p{
+    font-size: 2em;
+}
+
+.button-group {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.InfoContainer button {
+    font-size: 1.5em;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: auto;
+    min-width: 180px;
+}
+
+.exploreBtn {
+    background-color: #8B5A2B; /* Rich coffee brown */
+    color: #FFF5E6; /* Creamy off-white */
+    border: 2px solid #6F4E37; /* Slightly darker brown border */
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.staffLoginBtn {
+    background-color: #f39c12;
+    color: white;
+}
+
+.exploreBtn:hover {
+    background-color: #6F4E37; /* Darker brown on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(139, 90, 43, 0.3);
+    border-color: #5D4037; /* Even darker border on hover */
+}
+
+.staffLoginBtn:hover {
+    background-color: #e67e22;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.InfoContainer button:active {
+    transform: translateY(1px);
+}
+
+
+
+/* Home - About Us sector */
+.secondSectorHome{
+    /* background-color: red; */
+    height: 100vh;
+    width: 100%;
+    font-family: 'Poppins';
+}
+
+.secondSecOverlay{
+    /* background-color: rgba(0, 0, 0, 0.7); */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.widthContiner{
+    width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.AboutTextContainer{
+    /* background-color: green; */
+    width: fit-content;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+}
+
+.AboutTextContainer h1{
+    margin: 0;
+    font-weight: 600;
+}
+
+.aboutSpanText{
+    /* background-color: aqua; */
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.aboutUsContent{
+    background-color: #d8b88f;
+    width: 99vw;
+}
+
+.aboutWidthContentContiner{
+    width: 1400px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 50px 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.column{
+    display: flex;
+    align-items: center;
+}
+
+.aboutUsContent p{
+    /* background-color: aqua; */
+    width: 90%;
+    margin-right: 5%;
+    margin-left: 5%;
+    font-size: 1.25em;
+}
+
+
+
+/* Home - Contact Us sector */
+.thirdSectorHome{
+    /* background-color: red; */
+    height: 60vh;
+    width: 100%;
+    font-family: 'Poppins';
+}
+
+.thirdSecOverlay{
+    /* background-color: rgba(0, 0, 0, 0.7); */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.thirdSectorAlignDiv{
+    /* background-color: rgb(0, 68, 255); */
+    /* width: 1400px; */
+    padding: 10px;
+}
+
+.widthContiner{
+    width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ContactTextContainer{
+    /* background-color: yellow; */
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.ContactTextContainer h1{
+    font-weight: 600;
+}
+
+.ContactContent{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+    text-align: center;
+}
+
+.ContactContent p{
+    margin-top: 30px;
+}
+
+.contactCard{
+    background-color: #efa57b; /* For browsers that do not support gradients */
+    background-image: linear-gradient(to right, #F4A177 , #D8B88F);
+    border-radius: 5px;
+    padding: 50px 10px;
+}
